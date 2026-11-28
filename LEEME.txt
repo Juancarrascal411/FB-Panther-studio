@@ -1,0 +1,17 @@
+FB Panther Studio - Landing page
+
+Contenido:
+  index.html   Pagina completa (HTML, CSS y JS en un solo archivo)
+  logo.png     Logo (tambien usado para previsualizacion al compartir)
+  favicon.png  Icono de la pestana del navegador
+
+Como publicarla:
+  1. Sube TODO el contenido de esta carpeta a la raiz de tu hosting
+     (carpeta public_html, www o htdocs). index.html debe quedar en la raiz.
+  2. Abre tu dominio. No requiere base de datos ni PHP.
+  Tambien funciona en Netlify, Vercel o GitHub Pages arrastrando la carpeta.
+
+Notas:
+  - Las fuentes se cargan desde Google Fonts (requiere internet).
+  - WhatsApp: 573006656303. TikTok: @fb.panther.studio.
+  - Para cambiar precios, horarios o textos, edita index.html con cualquier editor.
